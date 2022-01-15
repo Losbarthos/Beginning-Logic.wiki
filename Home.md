@@ -60,7 +60,8 @@ and `C` can possibly substituted by `c`. With convention
 * `p1,N ≔ AN(a1,...,an,c)`
 we get the graph (p stands for premiss):
 ![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill2.png)
-Blue node - premisses (interpreted in further steps as conclusions) 
+
+Blue nodes - premisses (interpreted in further steps as conclusions) 
 
 red nodes - assumptions 
 
