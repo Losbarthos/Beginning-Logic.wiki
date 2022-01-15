@@ -18,7 +18,7 @@ Our output is the procedure which represents a derivation from the assumptions `
 Roughly defined by Lemmon, our procedure in setting out arguments will be as follows. Each step will be marked by a new line, and each line will be numbered consecutively. On each line will appear either an assumption of the argument as a whole or a conclusion drawn from propositions at earlier lines and based on these propositions as premisses. To the right of each proposition will be stated the rule of derivation used to justify its appearance at that stage and (where necessary) the numbers of the premisses used. To the left of each proposition will appear the numbers of the original assumptions on which the argument at that stage depends.
 
 # Rules of derivation
-Our rules of derivation shortly represented here as with the following table. The big letters A, B and C are representations of propositions. The rules itself are stored in a .csv-file. Call it rules.csv.
+Our rules of derivation shortly represented here as with the following table. The big letters A, B and C are representations of propositions. The rules itself are stored in a .`csv`-file. Call it r`ules.csv`.
 
 
 | Name          | Conclusion    | Assumption 1  | Assumption 2  | Assumption 3  |
@@ -38,6 +38,16 @@ Our rules of derivation shortly represented here as with the following table. Th
 # Basic concept of our derivation
 
 ## Step 1 - Initializing
-In our first step, all the input variables (assumptions and conclusion) will be represented as nodes of a graph.![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill1.png)  
+In our first step, all the input variables (assumptions `a1,..., an` and conclusion `c`) will be represented as nodes of a graph.![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill1.png)  
 Blue node - conclusion
 red nodes - assumptions
+
+## Step 2 - Evaluating some node
+Pick some node of blue/red ones from step 1 and evaluate it in following way:
+
+### Case 1 - Blue node
+It is possible to find some rule in `rules.csv`, call it `rule i` described by `A1, ..., AN ⊢ C` in which A1, ... , AN and C are functions which can be fully described by `a1, ..., an` and `c`. That means:
+* A1 = A1(a1,...,an,c)
+* A2 = A2(a1,...,an,c)
+* ...
+* AN = AN(a1,...,an,c)
