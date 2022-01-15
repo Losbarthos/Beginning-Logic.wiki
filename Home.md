@@ -3,22 +3,22 @@ In the book of E.J. Lemmon "[Beginning Logic](https://en.wikipedia.org/wiki/John
 
 This motivates me to start this little project. My aim is some program which gets as input some conclusion and assumptions. The result or output should be an derivation table introduced in the book and on top a graph which represents the derivation also.
 
-## Input
+# Input
 **conclusion**: proposition which we will show with help of rules of derivation
 
 **assumptions**: propositions which are needed to resolve the conclusion by the rules of derivation.
 
-## Output
+# Output
 **Convention:** We distinguish between assumptions and premisses. By an premiss, we shall  understand a proposition which is used, at a particular stage in the total argument, to obtain a certain conclusion.
 
 
 Our output is the procedure which represents a derivation from the assumptions `a1, a2, ..., an` to the conclusion `c`.
 
-### Output as table
+## Output as table
 Roughly defined by Lemmon, our procedure in setting out arguments will be as follows. Each step will be marked by a new line, and each line will be numbered consecutively. On each line will appear either an assumption of the argument as a whole or a conclusion drawn from propositions at earlier lines and based on these propositions as premisses. To the right of each proposition will be stated the rule of derivation used to justify its appearance at that stage and (where necessary) the numbers of the premisses used. To the left of each proposition will appear the numbers of the original assumptions on which the argument at that stage depends.
 
-### Rules of derivation
-Our rules of derivation shortly represented here as with the following table. The big letters A, B and C are representations of propositions. The rules itself are stored in a .csv-file.
+# Rules of derivation
+Our rules of derivation shortly represented here as with the following table. The big letters A, B and C are representations of propositions. The rules itself are stored in a .csv-file. Call it rules.csv.
 
 
 | Name          | Conclusion    | Assumption 1  | Assumption 2  | Assumption 3  |
@@ -34,3 +34,10 @@ Our rules of derivation shortly represented here as with the following table. Th
 | ↔I	        | (A↔B)	        | (A→B)         |  (B→A)        |               |
 | ↔E	        |((A→B)∧(B→A))	|  (A↔B)        |               |               |
 | →E	        | C	        |  A	        |  (A→C)        |               |
+
+# Basic concept of our derivation
+
+## Step 1 - Initializing
+In our first step, all the input variables (assumptions and conclusion) will be represented as nodes of a graph.![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill1.png)  
+Blue node - conclusion
+red nodes - assumptions
