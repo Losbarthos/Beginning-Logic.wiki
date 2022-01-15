@@ -17,8 +17,20 @@ Our output is the procedure which represents a derivation from the assumptions `
 ### Output as table
 Roughly defined by Lemmon, our procedure in setting out arguments will be as follows. Each step will be marked by a new line, and each line will be numbered consecutively. On each line will appear either an assumption of the argument as a whole or a conclusion drawn from propositions at earlier lines and based on these propositions as premisses. To the right of each proposition will be stated the rule of derivation used to justify its appearance at that stage and (where necessary) the numbers of the premisses used. To the left of each proposition will appear the numbers of the original assumptions on which the argument at that stage depends.
 
-### Output as graph
+### Rules of derivation
+The rules of derivation shortly represented here as with the following table
 
 
-
-##
+| Name          | Conclusion    | Assumption 1  | Assumption 2  | Assumption 3  |
+| ------------- |:-------------:| -------------:| -------------:| -------------:|
+| ∧I	        | (A∧B)         |   A           |     B         |               |
+| ∧E 1	        |  A            |  (A∧B)        |               |               |
+| ∧E 2          |  B            |  (A∧B)        |               |               |
+| ∨I 1          | (A∨B)         |   A           |               |               |
+| ∨I 2	        | (A∨B)         |   B           |               |               |
+| ∨E	        |  C            |  (A∨B)        | (A→C)         |  (B→C)        |
+| ¬I	        |  (¬C)         | (C→(A∧(¬A)))  |               |               |
+| ¬E	        |  C            |  (¬(¬C))      |               |               |
+| ↔I	        | (A↔B)	        | (A→B)         |  (B→A)        |               |
+| ↔E	        |((A→B)∧(B→A))	|  (A↔B)        |               |               |
+| →E	        | C	        |  A	        |  (A→C)        |               |
