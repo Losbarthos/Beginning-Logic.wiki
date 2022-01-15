@@ -40,6 +40,7 @@ Our rules of derivation shortly represented here as with the following table. Th
 ## Step 1 - Initializing
 In our first step, all the input variables (assumptions `a1,..., an` and conclusion `c`) will be represented as nodes of a graph.![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill1.png)  
 Blue node - conclusion
+
 red nodes - assumptions
 
 ## Step 2 - Evaluating some node
@@ -59,5 +60,9 @@ and `C` can possibly substituted by `c`. With convention
 * `p1,N ≔ AN(a1,...,an,c)`
 we get the graph (p stands for premiss):
 ![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill2.png)
+Blue node - premisses (interpreted in further steps as conclusions) 
 
+red nodes - assumptions 
+
+yellow node - inspected node
 
