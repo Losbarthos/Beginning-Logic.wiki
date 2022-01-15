@@ -46,8 +46,10 @@ red nodes - assumptions
 Pick some node of blue/red ones from step 1 and evaluate it in following way:
 
 ### Case 1 - Blue node
-It is possible to find some rule in `rules.csv`, call it `rule i` described by `A1, ..., AN ⊢ C` in which A1, ... , AN and C are functions which can be fully described by `a1, ..., an` and `c`. That means:
-* A1 = A1(a1,...,an,c)
-* A2 = A2(a1,...,an,c)
-* ...
-* AN = AN(a1,...,an,c)
+It is possible to find some rule in `rules.csv`, call it `rule i` described by `A1, ..., AN ⊢ C` in which A1, ... , AN are functions which can be fully described by `a1, ..., an` and `c`. That means:
+* `A1 = A1(a1,...,an,c)`
+* `A2 = A2(a1,...,an,c)`
+* `...`
+* `AN = AN(a1,...,an,c)`
+
+and `C` can possibly substituted by `c`.
