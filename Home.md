@@ -18,7 +18,7 @@ Our output is the procedure which represents a derivation from the assumptions `
 Roughly defined by Lemmon, our procedure in setting out arguments will be as follows. Each step will be marked by a new line, and each line will be numbered consecutively. On each line will appear either an assumption of the argument as a whole or a conclusion drawn from propositions at earlier lines and based on these propositions as premisses. To the right of each proposition will be stated the rule of derivation used to justify its appearance at that stage and (where necessary) the numbers of the premisses used. To the left of each proposition will appear the numbers of the original assumptions on which the argument at that stage depends.
 
 ### Rules of derivation
-The rules of derivation shortly represented here as with the following table
+Our rules of derivation shortly represented here as with the following table. The big letters A, B and C are representations of propositions. The rules itself are stored in a .csv-file.
 
 
 | Name          | Conclusion    | Assumption 1  | Assumption 2  | Assumption 3  |
