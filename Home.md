@@ -11,7 +11,10 @@ This motivates me to start this little project. My aim is some program which get
 ## Output
 Our output is the procedure which represents a derivation from the assumptions `a1, a2, ..., an` to the conclusion `c`.
 
+### Output as table
 Roughly defined by Lemmon, our procedure in setting out arguments will be as follows. Each step will be marked by a new line, and each line will be numbered consecutively. On each line will appear either an assumption of the argument as a whole or a conclusion drawn from propositions at earlier lines and based on these propositions as premisses. To the right of each proposition will be stated the rule of derivation used to justify its appearance at that stage and (where necessary) the numbers of the premisses used. To the left of each proposition will appear the numbers of the original assumptions on which the argument at that stage depends.
+
+### Output as graph
 
 In that context we distinguish between assumptions and premisses. By an premiss, we shall understand a proposition which is used, at a particular stage in the total argument, to obtain a certain conclusion. 
 
