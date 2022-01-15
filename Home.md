@@ -57,7 +57,7 @@ and `C` can possibly substituted by `c`. With convention
 * `p1,2 ≔ A1(a1,...,an,c)`
 * `...`
 * `p1,N ≔ AN(a1,...,an,c)`
-we get the graph:
+we get the graph (p stands for premiss):
 ![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill2.png)
 
 
