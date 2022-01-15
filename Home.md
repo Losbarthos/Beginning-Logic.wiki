@@ -9,9 +9,8 @@ This motivates me to start this little project. My aim is some program which get
 **assumptions**: propositions which are needed to resolve the conclusion by the rules of derivation.
 
 ## Output
-**Convention:** We distinguish between assumptions and premisses. By an premiss, we shall understand a proposition which is used, at a particular stage in the total argument, to obtain a certain conclusion.
+**Convention:** We distinguish between assumptions and premisses. By an premiss, we shall > understand a proposition which is used, at a particular stage in the total argument, to > obtain a certain conclusion.
 
-***
 
 Our output is the procedure which represents a derivation from the assumptions `a1, a2, ..., an` to the conclusion `c`.
 
