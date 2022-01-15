@@ -53,10 +53,10 @@ It is possible to find some rule in `rules.csv`, call it `ri1` described by `A1,
 * `AN = AN(a1,...,an,c)`
 
 and `C` can possibly substituted by `c`. With convention 
-* `P11 ≔ A1(a1,...,an,c)`
-* `P12 ≔ A1(a1,...,an,c)`
+* `p1,1 ≔ A1(a1,...,an,c)`
+* `p1,2 ≔ A1(a1,...,an,c)`
 * `...`
-* `P1N ≔ AN(a1,...,an,c)`
+* `p1,N ≔ AN(a1,...,an,c)`
 we get the graph:
 ![](https://github.com/Losbarthos/Beginning-Logic/blob/main/concept/source/ill2.png)
 
